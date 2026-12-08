@@ -2910,5 +2910,209 @@
       "inputTokens": 10427,
       "outputTokens": 3275
     }
+  },
+  {
+    "id": "20261208T024031",
+    "startedAt": "2026-12-08T02:40:31.447Z",
+    "status": "ok",
+    "model": "claude-opus-5-5",
+    "inputs": {
+      "postsFile": "data/posts.csv",
+      "postsSha": "2d2ee4e69053",
+      "brandSha": "188ec547178d",
+      "postCount": 15,
+      "weekStart": "2026-10-12"
+    },
+    "drafts": [
+      {
+        "date": "2026-10-12",
+        "platform": "linkedin",
+        "theme": "Practical skills",
+        "text": "Hot take: the hardest part of AI isn't the tools. It's that most people were never shown how to use them.\n\nOur 6-week cohort has now trained 300+ people across Ohio, Kentucky and Indiana. 70% of them had no technical background.\n\nThat number tells us something. The people being left out of AI aren't uninterested. They just haven't had a place to learn, hands-on, with others who are starting from the same spot.\n\nTraining people beats buying another tool. Agree or disagree?",
+        "why": "Builds on last week's top post (9.5% on LinkedIn), a training-over-tools hot take ending in a question, and adds a specific number and regional names, both linked to higher engagement.",
+        "id": "d1",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "Access for everyone",
+              "Practical skills",
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 476,
+            "limit": 1300
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 4,
+          "reason": "Specific numbers and places, warm and people-first, and it ends with an invitation, so it is on-brand. The \"Hot take\" opener and the debate-bait closing question lean slightly toward engagement-farming rather than a warm invitation; consider swapping the close for a next step such as joining the next cohort, and confirm the 300+ and 70% figures are backed by records."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      },
+      {
+        "date": "2026-10-13",
+        "platform": "x",
+        "theme": "Access for everyone",
+        "text": "Free \"AI for Small Business\" workshop this Thursday, 15 October, 6–8pm at Cincinnati Public Library (Main Branch). 40 seats, no technical background needed. What's one task you'd love to hand off first?",
+        "why": "Mirrors the 8.5% Cincinnati free-workshop post and brings X posts above 100 characters with a real place, numbers and a question, since X's hype-heavy short posts were the worst performers.",
+        "id": "d2",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "Access for everyone",
+              "Practical skills",
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 202,
+            "limit": 280
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 5,
+          "reason": "Specific (date, time, place, seat count), warm, plain language, no hype, and ends with an inviting question. Ready to publish as-is."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      },
+      {
+        "date": "2026-10-14",
+        "platform": "instagram",
+        "theme": "Access for everyone",
+        "text": "Meet Keisha. She runs a youth nonprofit in Covington, Kentucky.\n\nGrant reports used to take her two days. Now she uses an AI tool (a chat program that writes a first draft when you describe what you need), and the whole report takes half a day. She still edits every single one, because nobody knows her young people and her programme better than she does.\n\nThe AI handles the blank page. Keisha handles the judgement.\n\nWork at a nonprofit or community center? Join our free community AI session in Dayton this Saturday, 17 October, 10am–noon.\n\nWhat would you do with an extra day and a half? #Nonprofits #Midwest",
+        "why": "Follows the 8.1% 'Meet Denise' Instagram format: a named person in our region, a concrete before-and-after number, and a question at the end.",
+        "id": "d3",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "Access for everyone",
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 613,
+            "limit": 2200
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 5,
+          "reason": "Names a real person, place and outcome, explains the AI term in plain words, keeps people in charge of the work, and ends with a warm invitation using only two hashtags and no hype. One thing to check before posting: confirm that 17 October really falls on a Saturday in the year you publish, and that Keisha's time savings are verified."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      },
+      {
+        "date": "2026-10-15",
+        "platform": "linkedin",
+        "theme": "Practical skills",
+        "text": "Tom owns a heating and cooling company in Cincinnati.\n\nOvernight, an AI assistant (a tool that writes draft replies for you) prepares responses to customer quote requests. In the morning, Tom reviews each one before it's sent. The AI does the first draft. Tom does the deciding.\n\nWant to try something similar? Here's a prompt (the instruction you type into an AI tool) you can use today:\n\n\"Here is an email from a customer. Write a friendly reply in under 100 words that answers their question and suggests a time to call.\"\n\nPaste in a real customer email and see what comes back. What's the first thing you'd change in the reply?",
+        "why": "Combines the named-local-business-owner pattern from the 8.5% Cincinnati post with a hands-on prompt and a closing question, the strongest engagement signal last week (8.3%).",
+        "id": "d4",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 631,
+            "limit": 1300
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 5,
+          "reason": "Ready to publish: it names a real person and place, explains AI terms in plain words, keeps Tom in charge of decisions, and ends with a warm question instead of a sales pitch. One note: confirm Tom's story is real before posting, since the brand never claims results it cannot back up."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      },
+      {
+        "date": "2026-10-16",
+        "platform": "x",
+        "theme": "The Midwest builds",
+        "text": "MidwestCon wants first-time speakers from the region. Never given a talk before? You're exactly who we're looking for. Applications close Friday 30 October: [application link]. What story from your Ohio, Kentucky or Indiana community belongs on stage?",
+        "why": "Applies the regional-names (7.7%) and question (8.3%) signals to X, our weakest platform, and avoids the hype words that pulled posts down to 1.3%.",
+        "id": "d5",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "Access for everyone",
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 251,
+            "limit": 280
+          },
+          "placeholders": [
+            "[application link]"
+          ]
+        },
+        "voice": {
+          "score": 4,
+          "reason": "Warm, plain and inclusive, and it ends with an inviting question, so it is on-brand. It would be stronger with one concrete detail, such as a named past first-time speaker or a number, and the deadline line leans slightly toward urgency."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      }
+    ],
+    "analysis": {
+      "overallRate": 0.059323181049069376,
+      "summary": "15 posts, overall engagement rate 5.9%.\n\nBest performers:\n1. 9.5% on linkedin: \"Hot take: most companies don't need more AI tools. They need people trained to use the ones they already have. Agree or disagree?\"\n2. 8.5% on linkedin: \"Last Tuesday, 42 small business owners in Cincinnati built their first AI assistant in our free workshop. Most had never opened an AI tool before. By noon, a bakery owner had automated her catering inquiries. What would you automate first?\"\n3. 8.1% on instagram: \"Meet Denise. She runs a community center in Dayton and now uses AI to translate event flyers into 4 languages. This is what access looks like.\"\n\nWorst performers:\n1. 0.9% on x: \"Leverage cutting-edge AI to unlock synergy across your workflows. Link in bio.\"\n2. 1.2% on x: \"AI is a game-changer for every business. Don't get left behind. #AI #Innovation\"\n3. 1.4% on instagram: \"Unlock the future of AI with us. The revolution starts now. 🚀🚀🚀\"\n\nBy platform: linkedin 7.1% (5 posts), instagram 5.9% (5 posts), x 4.0% (5 posts)\n\nWhy (patterns that moved engagement):\n- Uses a banned hype word: 1.3% with (4 posts) vs 7.3% without (11 posts)\n- Names a real place or person in our region: 7.7% with (7 posts) vs 3.9% without (8 posts)\n- Asks the reader a question: 8.3% with (5 posts) vs 4.7% without (10 posts)\n- Includes a specific number: 7.6% with (6 posts) vs 4.4% without (9 posts)\n- Short (under 100 characters): 4.1% with (8 posts) vs 7.3% without (7 posts)\n\nNote: 15 posts is a small sample. Treat these as signals, not proof."
+    },
+    "totals": {
+      "drafted": 5,
+      "passed": 5,
+      "blocked": 0,
+      "avgVoice": 4.6
+    },
+    "finishedAt": "2026-12-08T02:41:05.335Z",
+    "claude": {
+      "calls": 6,
+      "inputTokens": 10348,
+      "outputTokens": 3551
+    }
   }
 ]
