@@ -3114,5 +3114,207 @@
       "inputTokens": 10348,
       "outputTokens": 3551
     }
+  },
+  {
+    "id": "20261215T102315",
+    "startedAt": "2026-12-15T10:23:15.678Z",
+    "status": "ok",
+    "model": "claude-opus-5-5",
+    "inputs": {
+      "postsFile": "data/posts.csv",
+      "postsSha": "2d2ee4e69053",
+      "brandSha": "188ec547178d",
+      "postCount": 15,
+      "weekStart": "2026-10-12"
+    },
+    "drafts": [
+      {
+        "date": "2026-10-12",
+        "platform": "linkedin",
+        "theme": "Practical skills",
+        "text": "Most teams don't need more AI tools. They need people trained to use the ones they already have.\n\nThat's why we built our 6-week cohort. So far it has trained 300+ people across Ohio, Kentucky and Indiana, and 70% of them had no technical background when they started.\n\nThey learned hands-on, at their own pace, using tools they already had.\n\nAgree or disagree: is your team short on tools, or short on training?",
+        "why": "Builds on last week's top post (9.5%), a training-over-tools question, and adds a specific number and regional places, which both lifted engagement.",
+        "id": "d1",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "Access for everyone",
+              "Practical skills",
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 412,
+            "limit": 1300
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 4,
+          "reason": "Warm, specific (numbers, states, outcome) and people-first, with an invitation at the end. It names no real person, though, and the '300+ trained' and '70% no technical background' claims must be verified before posting."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      },
+      {
+        "date": "2026-10-13",
+        "platform": "x",
+        "theme": "Access for everyone",
+        "text": "Free \"AI for Small Business\" workshop this Thursday, 15 Oct, 6–8pm at Cincinnati Public Library (Main Branch). 40 seats, no technical background needed.\n\nWhat's the first task you'd hand to an AI assistant?",
+        "why": "Mirrors the 8.5% Cincinnati free-workshop post and fixes X's weak 4.0% by dropping hype words and adding a place, a number and a question.",
+        "id": "d2",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "Access for everyone",
+              "Practical skills",
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 206,
+            "limit": 280
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 4,
+          "reason": "Specific, plain, warm and ends with an inviting question, with no hype or sales pressure. It reads a little like an event listing, so one human detail (who it's for, or what attendees will build) would lift it to publish-as-is."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      },
+      {
+        "date": "2026-10-14",
+        "platform": "instagram",
+        "theme": "Access for everyone",
+        "text": "Meet Keisha. She runs a youth nonprofit in Covington, Kentucky.\n\nGrant reports used to take her two days. Now AI drafts the first version, and the work takes half a day. She still reads and edits every one before it goes out.\n\nAI writes the first draft. Keisha brings the judgment, and gets time back for the kids she serves.\n\nWork at a nonprofit or community center? Join our free community AI session in Dayton this Saturday, 17 October, 10am–noon. Who would you bring along?",
+        "why": "Follows the 8.1% 'Meet Denise' Instagram format, a named person in our region with a concrete outcome, and adds a question since questions lifted engagement to 8.3%.",
+        "id": "d3",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "Access for everyone",
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 477,
+            "limit": 2200
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 5,
+          "reason": "Specific, warm and people-first: a named person, a real place, and a concrete time saving, with clear credit to Keisha's own judgment. It ends with a friendly invitation rather than a hard sell. Before posting, confirm that Keisha's two-days-to-half-a-day result is real and that 17 October actually falls on a Saturday this year."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      },
+      {
+        "date": "2026-10-16",
+        "platform": "linkedin",
+        "theme": "Practical skills",
+        "text": "Tom owns a heating and cooling company in Cincinnati. Overnight, an AI assistant drafts replies to quote requests. In the morning, Tom reviews each one before it's sent. Customers still hear from Tom. He just doesn't start from a blank page.\n\nWant to try something similar? Here's a prompt (the instruction you type into an AI tool) you can copy today:\n\n\"Here is an email from a customer. Write a friendly reply in under 100 words that answers their question and suggests a time to call.\"\n\nPaste in a real customer email and see what comes back. What would you change in the draft it gives you?",
+        "why": "Combines the named-local-person pattern (7.7%) with a reader question (8.3%), in the longer LinkedIn format that beat short posts last week.",
+        "id": "d4",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 594,
+            "limit": 1300
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 5,
+          "reason": "Publishable as-is: it names a real person and place, explains \"prompt\" in plain words, keeps Tom in charge so AI helps rather than replaces him, avoids hype and unbacked claims, and ends with a friendly question. Only optional polish would be adding a concrete outcome such as time saved, if it can be backed up."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      },
+      {
+        "date": "2026-10-17",
+        "platform": "x",
+        "theme": "The Midwest builds",
+        "text": "MidwestCon speaker applications close Friday 30 October. We want first-time speakers from Ohio, Kentucky and Indiana.\n\nTaught your team to use AI? Helped a community center try it for the first time? What would your talk be about? #MidwestCon",
+        "why": "Applies the regional-place and question patterns that beat X's 1.2% hype posts, using one hashtag and no banned words.",
+        "id": "d5",
+        "checks": {
+          "bannedWords": {
+            "pass": true,
+            "found": []
+          },
+          "theme": {
+            "pass": true,
+            "matched": [
+              "Access for everyone",
+              "The Midwest builds"
+            ]
+          },
+          "length": {
+            "pass": true,
+            "chars": 242,
+            "limit": 280
+          },
+          "placeholders": []
+        },
+        "voice": {
+          "score": 4,
+          "reason": "Warm, specific (date, states, first-time speakers) and ends with an inviting question, with one hashtag and no hype. It could use one concrete named person or outcome to reach a 5, and the deadline is stated plainly rather than as pressure, so only light polish is needed."
+        },
+        "decision": "pass",
+        "reasons": [],
+        "slack": "posted"
+      }
+    ],
+    "analysis": {
+      "overallRate": 0.059323181049069376,
+      "summary": "15 posts, overall engagement rate 5.9%.\n\nBest performers:\n1. 9.5% on linkedin: \"Hot take: most companies don't need more AI tools. They need people trained to use the ones they already have. Agree or disagree?\"\n2. 8.5% on linkedin: \"Last Tuesday, 42 small business owners in Cincinnati built their first AI assistant in our free workshop. Most had never opened an AI tool before. By noon, a bakery owner had automated her catering inquiries. What would you automate first?\"\n3. 8.1% on instagram: \"Meet Denise. She runs a community center in Dayton and now uses AI to translate event flyers into 4 languages. This is what access looks like.\"\n\nWorst performers:\n1. 0.9% on x: \"Leverage cutting-edge AI to unlock synergy across your workflows. Link in bio.\"\n2. 1.2% on x: \"AI is a game-changer for every business. Don't get left behind. #AI #Innovation\"\n3. 1.4% on instagram: \"Unlock the future of AI with us. The revolution starts now. 🚀🚀🚀\"\n\nBy platform: linkedin 7.1% (5 posts), instagram 5.9% (5 posts), x 4.0% (5 posts)\n\nWhy (patterns that moved engagement):\n- Uses a banned hype word: 1.3% with (4 posts) vs 7.3% without (11 posts)\n- Names a real place or person in our region: 7.7% with (7 posts) vs 3.9% without (8 posts)\n- Asks the reader a question: 8.3% with (5 posts) vs 4.7% without (10 posts)\n- Includes a specific number: 7.6% with (6 posts) vs 4.4% without (9 posts)\n- Short (under 100 characters): 4.1% with (8 posts) vs 7.3% without (7 posts)\n\nNote: 15 posts is a small sample. Treat these as signals, not proof."
+    },
+    "totals": {
+      "drafted": 5,
+      "passed": 5,
+      "blocked": 0,
+      "avgVoice": 4.4
+    },
+    "finishedAt": "2026-12-15T10:23:43.666Z",
+    "claude": {
+      "calls": 6,
+      "inputTokens": 10282,
+      "outputTokens": 2834
+    }
   }
 ]
